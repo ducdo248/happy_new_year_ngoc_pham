@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>New Year Gift</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="fireworksCanvas"></canvas>
+
+    <div class="login-screen" id="loginScreen">
+        <div class="login-card">
+            <h2>New Year Surprise 🎁</h2>
+            <input type="text" id="herName" placeholder="Ai đang ghé thăm vậy?">
+            <input type="password" id="password" placeholder="Mã khai xuân">
+            <p class="hint">Gợi ý nhỏ thôi… là một ngày đặc biệt của em, chỉ gồm 6 con số thuii</p>
+            <button id="loginBtn">Open Gift</button>
+            <p class="error-message" id="errorMessage"></p>
+        </div>
+    </div>
+
+    <div class="main-content" id="mainContent">
+        <header>
+            <h1 id="mainTitle"></h1>
+        </header>
+
+        <section class="image-section">
+            <div class="avatar-frame">
+                <img src="mn_fb.jpg" alt="Her Photo">
+            </div>
+        </section>
+
+        <section class="letter-section">
+            <div class="letter-card">
+                <p id="typingText"></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>From <span id="yourName">Ducdo</span> with ❤️</p>
+        </footer>
+    </div>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-slowmotion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Firework ambience sound -->
+    <audio id="fireworkAmbience" loop>
+        <source src="tieng_phao_hoa_no.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
